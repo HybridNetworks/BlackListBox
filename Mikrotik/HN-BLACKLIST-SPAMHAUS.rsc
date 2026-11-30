@@ -5,7 +5,7 @@
 # Maintainer URL  : https://spamhaus.org/
 # Category        : reputation, spam
 #
-# Last Update     : 2026-11-29 06:33:26
+# Last Update     : 2026-11-30 07:14:22
 # Blacklist       : SPAMHAUS-DROP
 #
 # ABOUT CONTACT:
