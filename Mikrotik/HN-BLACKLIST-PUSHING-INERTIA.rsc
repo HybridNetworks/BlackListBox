@@ -5,7 +5,7 @@
 # Maintainer URL  : http://pushinginertia.com/
 # Category        : reputation, bots, spiders, scrapers
 #
-# Last Update     : 2026-11-30 07:14:40
+# Last Update     : 2026-12-01 15:09:53
 # Blacklist       : PUSHING-INERTIA
 #
 # ABOUT CONTACT:
