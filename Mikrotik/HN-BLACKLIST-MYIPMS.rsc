@@ -5,7 +5,7 @@
 # Maintainer URL  : https://myip.ms/
 # Category        : abuse, webbot
 #
-# Last Update     : 2026-12-06 06:42:02
+# Last Update     : 2026-12-07 07:12:20
 # Blacklist       : MYIPMS-DATABASE
 #
 # ABOUT CONTACT:
