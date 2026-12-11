@@ -5,7 +5,7 @@
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
 #
-# Last Update     : 2026-12-10 13:49:54
+# Last Update     : 2026-12-11 14:20:59
 # Blacklist       : PGL-YOYO-ADS
 #
 # ABOUT CONTACT:
@@ -377,7 +377,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.8
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.9
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.18.222
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.183.145
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.21.10
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.70.82
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.74.189
@@ -7014,7 +7013,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.253.146
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.244
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.245
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.90
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.7.87
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.8.141.90
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.8.167.249
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.9.145.149
