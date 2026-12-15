@@ -5,7 +5,7 @@
 # Maintainer URL  : http://www.stopforumspam.com/
 # Category        : abuse, spam
 #
-# Last Update     : 2026-12-14 13:18:34
+# Last Update     : 2026-12-15 19:02:57
 # Blacklist       : STOP-FORUM-SPAM
 #
 # ABOUT CONTACT:
