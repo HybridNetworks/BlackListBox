@@ -5,7 +5,7 @@
 # Maintainer URL  : https://www.dan.me.uk/
 # Category        : anonymizers, tor
 #
-# Last Update     : 2026-12-15 19:02:57
+# Last Update     : 2026-12-16 11:28:37
 # Blacklist       : DYNAMIC-TOR-NODES
 #
 # ABOUT CONTACT:
