@@ -5,7 +5,7 @@
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
 #
-# Last Update     : 2026-12-16 11:26:15
+# Last Update     : 2026-12-17 05:14:25
 # Blacklist       : PGL-YOYO-ADS
 #
 # ABOUT CONTACT:
@@ -1279,7 +1279,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.203.227.118
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.22.164.62
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.227.204.179
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.229.3.120
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.231.202.29
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.239.249.18
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.239.4.55
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=193.239.5.103
@@ -1429,7 +1428,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.70.234.209
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.70.234.215
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.71.107.25
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.72.108.14
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.8.80.8
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.84.16.2
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.84.16.3
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=194.9.24.129
@@ -8217,7 +8215,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=89.250.252.33
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=89.250.252.36
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=89.250.252.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=89.31.143.1
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=89.35.55.35
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=90.156.178.46
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=90.156.178.47
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=90.156.194.133
