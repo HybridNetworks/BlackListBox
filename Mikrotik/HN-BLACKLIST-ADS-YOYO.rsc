@@ -5,7 +5,7 @@
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
 #
-# Last Update     : 2026-12-18 04:41:20
+# Last Update     : 2026-12-19 04:33:19
 # Blacklist       : PGL-YOYO-ADS
 #
 # ABOUT CONTACT:
