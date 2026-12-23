@@ -5,7 +5,7 @@
 # Maintainer URL  : https://github.com/Ultimate-Hosts-Blacklist/
 # Category        : attacks, wordpress
 #
-# Last Update     : 2026-12-22 06:04:44
+# Last Update     : 2026-12-23 05:28:51
 # Blacklist       : TOP-ATTACK-WPS
 #
 # ABOUT CONTACT:
