@@ -5,7 +5,7 @@
 # Maintainer URL  : https://firehol.org/
 # Category        : attacks
 #
-# Last Update     : 2026-12-24 05:30:19
+# Last Update     : 2026-12-25 05:15:40
 # Blacklist       : FIREHOL-LEVEL1
 #
 # ABOUT CONTACT:
