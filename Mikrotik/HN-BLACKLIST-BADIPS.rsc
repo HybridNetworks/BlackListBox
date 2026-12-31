@@ -5,7 +5,7 @@
 # Maintainer URL  : https://badips.com
 # Category        : malware
 #
-# Last Update     : 2026-12-30 05:39:26
+# Last Update     : 2026-12-31 05:41:02
 # Blacklist       : BADIPS
 #
 # ABOUT CONTACT:
