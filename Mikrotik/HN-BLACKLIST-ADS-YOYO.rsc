@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : Yoyo Internet Services
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
 #
-# Last Update     : 2026-12-31 05:40:53
+# Last Update     : 2027-01-01 05:59:21
 # Blacklist       : PGL-YOYO-ADS
 #
 # ABOUT CONTACT:

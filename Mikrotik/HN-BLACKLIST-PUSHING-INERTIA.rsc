@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : Pushing Inertia
 # Maintainer URL  : http://pushinginertia.com/
 # Category        : reputation, bots, spiders, scrapers
 #
-# Last Update     : 2026-12-31 05:41:06
+# Last Update     : 2027-01-01 05:59:32
 # Blacklist       : PUSHING-INERTIA
 #
 # ABOUT CONTACT:

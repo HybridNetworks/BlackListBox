@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : The Spamhaus Project
 # Maintainer URL  : https://spamhaus.org/
 # Category        : reputation, spam
 #
-# Last Update     : 2026-12-31 05:40:49
+# Last Update     : 2027-01-01 05:59:19
 # Blacklist       : SPAMHAUS-DROP
 #
 # ABOUT CONTACT:

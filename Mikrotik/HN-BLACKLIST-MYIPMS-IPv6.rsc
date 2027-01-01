@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : My IP Address | Blacklist IP
 # Maintainer URL  : https://myip.ms/
 # Category        : abuse, webbot
 #
-# Last Update     : 2026-12-31 05:40:51
+# Last Update     : 2027-01-01 05:59:20
 # Blacklist       : MYIPMS-DATABASE-IPv6
 #
 # ABOUT CONTACT:

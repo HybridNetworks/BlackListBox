@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : Ultimate Hosts Blacklist
 # Maintainer URL  : https://github.com/Ultimate-Hosts-Blacklist/
 # Category        : attacks, wordpress
 #
-# Last Update     : 2026-12-31 05:41:02
+# Last Update     : 2027-01-01 05:59:29
 # Blacklist       : TOP-ATTACK-WPS
 #
 # ABOUT CONTACT:

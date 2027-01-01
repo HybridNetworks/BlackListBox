@@ -1,11 +1,11 @@
 # ============================================================
-# (C) 2011-2026 HybridNetworks Ltd. -- All Rights Reserved
+# (C) 2011-2027 HybridNetworks Ltd. -- All Rights Reserved
 #
 # Maintainer      : FireHOL
 # Maintainer URL  : https://firehol.org/
 # Category        : attacks
 #
-# Last Update     : 2026-12-31 05:40:54
+# Last Update     : 2027-01-01 05:59:22
 # Blacklist       : FIREHOL-LEVEL1
 #
 # ABOUT CONTACT:
